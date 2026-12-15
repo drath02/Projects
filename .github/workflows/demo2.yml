@@ -4,5 +4,11 @@ jobs:
   my-job:
     runs-on: ubuntu-latest
     steps:
-      - name: my script
+      - name: step 1 - Print Hello World
         run: echo "Hello World"
+        
+      - name: step 2 - Welcome message
+        run: echo "Welcome to GitHub Action"
+
+      - name: step 3 - Learning CI/CD
+        run: echo "Learning CI/CD"
