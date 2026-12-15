@@ -1,0 +1,8 @@
+name: hello world
+on: push
+job:
+  my-job:
+    run-on: ubuntu-latest
+    steps:
+      -name: my script
+      run: echo "Hello World"
